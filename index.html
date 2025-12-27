@@ -1,0 +1,60 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Aarohi!</title>
+<style>
+  body { font-family: 'Arial', sans-serif; text-align: center; background: #fce4ec; color: #880e4f; padding: 20px; }
+  h1 { font-size: 3em; margin-bottom: 0; }
+  h2 { margin-top: 0; font-size: 1.5em; }
+  #countdown { font-size: 2em; margin: 20px 0; }
+  #message { margin: 30px auto; max-width: 700px; font-size: 1.2em; line-height: 1.6; }
+  #cake { margin: 20px auto; width: 150px; }
+  .confetti { position: fixed; width: 10px; height: 10px; background-color: #f50057; top: -10px; animation: fall 3s linear infinite; }
+  @keyframes fall { to { transform: translateY(100vh) rotate(360deg); } }
+</style>
+</head>
+<body><h1>Happy Birthday Aarohi!</h1>
+<h2>From Geetanshu</h2>
+<div id="countdown"><strong>Today is your special day!</strong></div>
+<div id="message">
+Your name means a rise<br>
+A journey upwards<br>
+A quiet strength that grows with time<br>
+And that is exactly how you exist in my life<br>
+You lift my days without trying<br>
+You make me believe in better things<br>
+Just by being you<br>
+My name is Geetanshu<br>
+A soul of songs<br>
+And maybe that is why destiny chose you<br>
+Because every song needs a rise to feel complete<br>
+When my Geet meets your Aarohi<br>
+It finally knows where to go<br>
+Beyond names and meanings<br>
+You are my comfort my excitement my peace<br>
+You are the reason I smile without checking the time<br>
+And the reason my heart feels sure<br>
+On your birthday I wish you growth happiness and endless light<br>
+May you always keep rising<br>
+And may I always walk beside you<br>
+Happy Birthday<br>
+Always yours
+</div>
+<img id="cake" src="https://upload.wikimedia.org/wikipedia/commons/1/12/Chocolate_cake.png" alt="Birthday Cake"><script>
+// Confetti Animation
+function startConfetti() {
+  for(let i = 0; i < 100; i++) {
+    const confetti = document.createElement('div');
+    confetti.classList.add('confetti');
+    confetti.style.left = Math.random() * window.innerWidth + 'px';
+    confetti.style.backgroundColor = `hsl(${Math.random() * 360}, 100%, 50%)`;
+    confetti.style.animationDuration = 2 + Math.random() * 3 + 's';
+    document.body.appendChild(confetti);
+  }
+}
+
+// Start confetti immediately
+startConfetti();
+</script></body>
+</html>
